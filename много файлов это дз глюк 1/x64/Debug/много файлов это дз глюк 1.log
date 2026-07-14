@@ -1,0 +1,7 @@
+﻿  много файлов это дз глюк 1.cpp
+много файлов это дз глюк 1.obj : error LNK2019: ссылка на неразрешенный внешний символ "double __cdecl add(double,double)" (?add@@YANNN@Z) в функции main.
+много файлов это дз глюк 1.obj : error LNK2019: ссылка на неразрешенный внешний символ "double __cdecl subtract(double,double)" (?subtract@@YANNN@Z) в функции main.
+много файлов это дз глюк 1.obj : error LNK2019: ссылка на неразрешенный внешний символ "double __cdecl multiply(double,double)" (?multiply@@YANNN@Z) в функции main.
+много файлов это дз глюк 1.obj : error LNK2019: ссылка на неразрешенный внешний символ "double __cdecl divide(double,double)" (?divide@@YANNN@Z) в функции main.
+много файлов это дз глюк 1.obj : error LNK2019: ссылка на неразрешенный внешний символ "double __cdecl power(double,double)" (?power@@YANNN@Z) в функции main.
+C:\Users\bogda\source\repos\много файлов это дз глюк 1\x64\Debug\много файлов это дз глюк 1.exe : fatal error LNK1120: неразрешенных внешних элементов: 5
